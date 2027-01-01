@@ -50,7 +50,7 @@ normative:
   RFC7519:
 
 informative:
-  RFC5226:
+  RFC8126:
   ISO30107-1:
     target: https://www.iso.org/standard/83828.html
     title: "Information technology - Biometric presentation attack detection - Part 1: Framework"
@@ -361,7 +361,7 @@ This specification registers the Identity Verification Method values
 defined in {{ivmValues}}.
 
 Values are registered on an Expert Review
-{{RFC5226}} basis after a three-week review period on the &lt;jwt-reg-review@ietf.org&gt; mailing
+{{RFC8126}} basis after a three-week review period on the &lt;jwt-reg-review@ietf.org&gt; mailing
 list, on the advice of one or more Designated Experts.
 To increase potential interoperability, the Designated Experts are requested to encourage
 registrants to provide the location of a publicly accessible specification
@@ -550,6 +550,10 @@ for their contributions to the specification.
 {: numbered="false"}
 
 [[ to be removed by the RFC Editor before publication as an RFC ]]
+
+-05
+
+* Updated RFC 5226 to RFC 8126.
 
 -04
 
