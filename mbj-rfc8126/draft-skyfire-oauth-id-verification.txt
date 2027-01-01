@@ -5,12 +5,12 @@
 Web Authorization Protocol                                    A. Agarwal
 Internet-Draft                                      Skyfire Systems Inc.
 Intended status: Standards Track                                M. Jones
-Expires: 19 May 2027                              Self-Issued Consulting
+Expires: 5 July 2027                              Self-Issued Consulting
                                                                   N. Ali
                                                                 Experian
                                                                S. Thumma
                                                                   Akamai
-                                                        15 November 2026
+                                                          1 January 2027
 
 
                   Identity Verification Methods Values
@@ -50,11 +50,11 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 19 May 2027.
+   This Internet-Draft will expire on 5 July 2027.
 
 Copyright Notice
 
-   Copyright (c) 2026 IETF Trust and the persons identified as the
+   Copyright (c) 2027 IETF Trust and the persons identified as the
    document authors.  All rights reserved.
 
    This document is subject to BCP 78 and the IETF Trust's Legal
@@ -341,7 +341,7 @@ Table of Contents
    specification that defines it.  This specification registers the
    Identity Verification Method values defined in Section 3.3.
 
-   Values are registered on an Expert Review [RFC5226] basis after a
+   Values are registered on an Expert Review [RFC8126] basis after a
    three-week review period on the <jwt-reg-review@ietf.org> mailing
    list, on the advice of one or more Designated Experts.  To increase
    potential interoperability, the Designated Experts are requested to
@@ -590,9 +590,9 @@ Table of Contents
    [I-D.skyfire-oauth-kyapay-token]
               Agarwal, A. and M. B. Jones, "KYAPay Token", Work in
               Progress, Internet-Draft, draft-skyfire-oauth-kyapay-
-              token-03, 2 November 2026,
+              token-04, 15 November 2026,
               <https://datatracker.ietf.org/doc/html/draft-skyfire-
-              oauth-kyapay-token-03>.
+              oauth-kyapay-token-04>.
 
    [IANA.AMR] IANA, "Authentication Method Reference Values",
               <https://www.iana.org/assignments/authentication-method-
@@ -627,10 +627,10 @@ Table of Contents
               <https://openid.net/specs/openid-ida-verified-claims-
               1_0.html>.
 
-   [RFC5226]  Narten, T. and H. Alvestrand, "Guidelines for Writing an
-              IANA Considerations Section in RFCs", RFC 5226,
-              DOI 10.17487/RFC5226, May 2008,
-              <https://www.rfc-editor.org/rfc/rfc5226>.
+   [RFC8126]  Cotton, M., Leiba, B., and T. Narten, "Guidelines for
+              Writing an IANA Considerations Section in RFCs", BCP 26,
+              RFC 8126, DOI 10.17487/RFC8126, June 2017,
+              <https://www.rfc-editor.org/rfc/rfc8126>.
 
    [RFC8485]  Richer, J., Ed. and L. Johansson, "Vectors of Trust",
               RFC 8485, DOI 10.17487/RFC8485, October 2018,
@@ -644,6 +644,10 @@ Acknowledgments
 Document History
 
    [[ to be removed by the RFC Editor before publication as an RFC ]]
+
+   -05
+
+   *  Updated RFC 5226 to RFC 8126.
 
    -04
 
